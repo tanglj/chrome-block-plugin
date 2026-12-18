@@ -1,3 +1,12 @@
+---
+project_name: Chrome网站屏蔽插件
+english_name: chrome-block-plugin
+introduction: 名为 TBlock 的 Chrome 扩展，基于 declarativeNetRequest 按域名或页面屏蔽网站。
+add_time: 2026-01-27
+tags: [Chrome插件]
+remark: ''
+services: []
+---
 # TBlock
 
 一个简单易用的 Chrome 网站屏蔽插件，支持按域名或特定页面进行屏蔽。
